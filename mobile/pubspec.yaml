@@ -1,0 +1,17 @@
+name: handcraft_mobile
+description: Handcraft marketplace client
+publish_to: "none"
+version: 0.0.1
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^0.13.0
+  flutter_secure_storage: ^5.0.2
+  image_picker: ^0.8.7+3
+  cached_network_image: ^3.2.3
+  flutter_stripe: ^10.4.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
